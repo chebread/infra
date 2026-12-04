@@ -3,7 +3,7 @@ import * as entrypoint from "./src/index.ts" with { type: "cf-worker" };
 
 export default defineConfig({
 	worker: {
-		name: "golinks",
+		name: "infra",
 		compatibilityDate: "2026-09-30",
 		entrypoint,
 		triggers: [

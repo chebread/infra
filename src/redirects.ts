@@ -27,10 +27,12 @@ export const redirects: Record<string, string> = {
   codeforces: "https://codeforces.com/profile/haneum",
   reddit: "https://www.reddit.com/user/Chebread/",
   wikidocs: "https://wikidocs.net/profile/info/book/29663",
-  lobste: "https://lobste.rs/~chebread",
+  lobsters: "https://lobste.rs/~chebread",
+  openstreetmap: "https://community.openstreetmap.org/u/chebread",
+  osm: "https://community.openstreetmap.org/u/chebread",
   // 커스텀
   resume: "https://chebread.org/about",
-  blog: "https://chebread.org/posts/%EC%A0%84%EC%B2%B4",
+  blog: "https://chebread.org",
   email: "mailto:che@chebread.org",
   sponsor: "https://fairy.hada.io/@chebread",
 };
