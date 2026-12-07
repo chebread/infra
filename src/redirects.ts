@@ -35,4 +35,6 @@ export const redirects: Record<string, string> = {
   blog: "https://chebread.org",
   email: "mailto:che@chebread.org",
   sponsor: "https://fairy.hada.io/@chebread",
+  rss: "https://chebread.org/rss.xml",
+  meet: "https://cal.com/chebread"
 };
