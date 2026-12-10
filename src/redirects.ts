@@ -20,7 +20,6 @@ export const redirects: Record<string, string> = {
   linkedin: "https://www.linkedin.com/in/che-bread/",
   hackernews: "https://news.ycombinator.com/user?id=chebread",
   hn: "https://news.ycombinator.com/user?id=chebread",
-  disquiet: "https://disquiet.io/profiles/mJtpNv",
   codeberg: "https://codeberg.org/chebread",
   okky: "https://okky.kr/users/169353",
   discord: "https://discord.com/users/1076488742698758225",
@@ -29,7 +28,6 @@ export const redirects: Record<string, string> = {
   wikidocs: "https://wikidocs.net/profile/info/book/29663",
   lobsters: "https://lobste.rs/~chebread",
   openstreetmap: "https://community.openstreetmap.org/u/chebread",
-  osm: "https://community.openstreetmap.org/u/chebread",
   // 커스텀
   resume: "https://chebread.org/about",
   blog: "https://chebread.org",
