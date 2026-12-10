@@ -7,7 +7,6 @@
 export const redirects: Record<string, string> = {
   // 후원
   fairy: "https://fairy.hada.io/@chebread",
-  buymeacoffee: "https://buymeacoffee.com/chebread",
   "github-sponsors": "https://github.com/sponsors/chebread/",
   // 서비스
   github: "https://github.com/chebread",
